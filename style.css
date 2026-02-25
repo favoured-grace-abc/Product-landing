@@ -36,6 +36,55 @@ ul {
     font-size: 15px;
     transition: color 0.3s ease;
  }
- .nav-link:hover{
-    color: #1e293b;
+ .nav-links a:hover {
+    color: #a78bfa;
  }
+ .hero {
+  background: linear-gradient(135deg, #0f172a, #1e40af);
+  background-image: url(output.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  color: white;
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* HERO CONTENT */
+.hero-content {
+  max-width: 680px;
+  padding: 20px;
+}
+
+/* HEADLINE */
+.hero-content h1 {
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  opacity: 0.85;
+  margin-bottom: 36px;
+}
+
+.btn {
+  background: #7c3aed;
+
+  color: white;
+  padding: 14px 36px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #6c5198;
+}
